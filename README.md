@@ -192,7 +192,7 @@ make db-connect                     # Connect to database (terminal 2)
 
 ## Thesis
 
-This project is part of an examensarbete (bachelor thesis) at Chas Academy, DevOps programme 2025.
+This project is part of an examensarbete (bachelor thesis) at Chas Academy, DevOps programme 2026.
 
 **Title:** Infrastructure as Code – En jämförelse mellan Terraform och Pulumi för kundens molninfrastruktur
 
